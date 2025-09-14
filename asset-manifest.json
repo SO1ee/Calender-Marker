@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Calender-Marker/static/css/main.d42f77e6.css",
+    "main.js": "/Calender-Marker/static/js/main.30f46dd8.js",
+    "static/js/453.6dbb535f.chunk.js": "/Calender-Marker/static/js/453.6dbb535f.chunk.js",
+    "index.html": "/Calender-Marker/index.html",
+    "main.d42f77e6.css.map": "/Calender-Marker/static/css/main.d42f77e6.css.map",
+    "main.30f46dd8.js.map": "/Calender-Marker/static/js/main.30f46dd8.js.map",
+    "453.6dbb535f.chunk.js.map": "/Calender-Marker/static/js/453.6dbb535f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d42f77e6.css",
+    "static/js/main.30f46dd8.js"
+  ]
+}
